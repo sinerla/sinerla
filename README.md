@@ -8,10 +8,10 @@ I co-founded **[Sinerla Development](https://github.com/sinerla-development)** w
 
 ### 🛠️ Tech Stack & Tools
 
-* **Programming & Scripting:** Python, JavaScript, Bash
-* **IoT & Smart Home:** Home Assistant, ESP32/ESP8266, Zigbee, MQTT
+* **Programming & Scripting:** Python, JavaScript, C+, PHP
+* **IoT & Smart Home:** Home Bridge, Homekit, Zigbee, Matter
 * **Hardware & Audio:** Electronics repair, microcircuits, audio engineering
-* **Systems & DevOps:** Linux, Docker
+* **Systems & DevOps:** Linux, Windows, iOs, Android
 
 ---
 
