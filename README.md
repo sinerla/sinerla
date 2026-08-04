@@ -24,5 +24,6 @@ I co-founded **[Sinerla Development](https://github.com/sinerla-development)** w
 
 ### 📬 Connect with Me
 * **Website:** [sinerla.fi](https://sinerla.fi)
+* **Github Website:** [sinerla.github.io](https://sinerla.github.io)
 * **Email:** [lauri@sinerla.fi](mailto:lauri@sinerla.fi)
 * **GitHub (Organization):** [github.com/sinerla-development](https://github.com/sinerla-development)
