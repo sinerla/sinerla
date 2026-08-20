@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Lauri!
 
-I am a 17-year-old dual-degree student from Finland. I'm deeply passionate about coding, smart home automation, audio technology, and hardware optimizing. When I'm not sitting at my keyboard or holding a soldering iron, you'll probably find me hitting the gym.
+I am a 18-year-old dual-degree student from Finland. I'm deeply passionate about coding, smart home automation, audio technology, and hardware optimizing. When I'm not sitting at my keyboard or holding a soldering iron, you'll probably find me hitting the gym.
 
 I co-founded **[Sinerla Development](https://github.com/sinerla-development)** with a friend, where we build clean automation solutions and software.
 
